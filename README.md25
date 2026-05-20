@@ -1,0 +1,3 @@
+Ejercicio 25 - BC5
+Añadir funcionalidad para filtrar y buscar empleados en el TableView
+Al ejecutar la aplicación se abre una ventana de 520x420 píxeles con el título "Ejercicio 25 - Filtrar empleados". Contiene un botón "Cargar datos" que obtiene los empleados de la base de datos y los almacena en una ObservableList maestra. La tabla usa una FilteredList que envuelve dicha lista, de modo que los filtros se aplican sin volver a consultar la base de datos. Hay dos campos de búsqueda: uno filtra por nombre (insensible a mayúsculas) y otro por salario mínimo. Ambos tienen listeners que actualizan el predicado del filtro en tiempo real combinando ambas condiciones simultáneamente.
